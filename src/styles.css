@@ -2038,3 +2038,62 @@ Preloader
   }
 
 }
+
+/* =========================================
+   FINAL MOBILE OVERFLOW FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+  /* Обмеження ширини карток */
+  .page,
+  .card,
+  .form-grid,
+  .field {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  /* Поле дати */
+  .field input[type="text"] {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  /* Контейнер історії */
+  .table-wrapper {
+    display: block !important;
+    position: relative;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  /* Сама таблиця */
+  .table-wrapper table {
+    display: table;
+    width: 760px !important;
+    min-width: 760px !important;
+    max-width: none !important;
+    table-layout: auto;
+  }
+
+  /* Не дозволяємо сторінці розширюватися */
+  html,
+  body,
+  #root {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+}

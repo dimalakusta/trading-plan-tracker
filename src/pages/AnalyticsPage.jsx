@@ -1244,9 +1244,10 @@ export default function AnalyticsPage() {
               День
             </label>
 
+
             <input
-              type="number"
-              value={formDay}
+              type="text"
+              value={formatDate(formDate)}
               readOnly
               className="readonly-input"
             />
